@@ -1,0 +1,6 @@
+.env
+*.db
+__pycache__/
+*.pyc
+bot-backup.py
+bot-timeout-backup.py
